@@ -1,22 +1,22 @@
 # Design Patterns
 
 
-## 📖 Design Patterns inclus
+## Included Design Patterns
 
-### 1️⃣ DP-Adapter
-Permet de faire collaborer des interfaces incompatibles en les adaptant.
+### 1️ - DP-Adapter
+Allows incompatible interfaces to collaborate by adapting them to one another.
 
-### 2️⃣ DP-Composite
-Permet de traiter des objets individuels et des collections d’objets de manière uniforme.
+### 2️ - DP-Composite
+Allows you to treat individual objects and collections of objects uniformly.
 
-### 3️⃣ DP-Decorator
-Permet d’ajouter dynamiquement des fonctionnalités à un objet sans modifier son code.
+### 3️ - DP-Decorator
+Allows you to dynamically add features or behaviors to an object without modifying its code.
 
-### 4️⃣ DP-Observer
-Permet de notifier automatiquement des objets abonnés lors d’un changement d’état.
+### 4️ - DP-Observer
+Allows subscriber objects to be automatically notified whenever a state change occurs.
 
-### 5️⃣ DP-Proxy
-Permet de contrôler l’accès à un objet, pour la sécurité ou l’optimisation des ressources.
+### 5️ - DP-Proxy
+Allows you to control access to an object for security purposes or resource optimization.
 
-### 6️⃣ DP-Strategy
-Permet de définir une famille d’algorithmes et de les rendre interchangeables à l’exécution.
+### 6️ - DP-Strategy
+Allows you to define a family of algorithms and make them interchangeable at runtime.
